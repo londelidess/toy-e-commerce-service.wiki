@@ -1,5 +1,5 @@
 ![db-schema](https://github.com/londelidess/shopping-website/blob/main/images/db-schema.png)
-![db-schema](https://github.com/londelidess/shopping-website/blob/main/images/db-schema.png)
+
 ## Authentication
 
 * Users can check if they're authenticated.
