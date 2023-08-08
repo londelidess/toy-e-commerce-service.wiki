@@ -1,4 +1,4 @@
-[db-schema.png](https://github.com/londelidess/shopping-website/blob/main/images/db-schema.png)
+![db-schema.png](https://github.com/londelidess/shopping-website/blob/main/images/db-schema.png)
 
 ## Authentication
 
