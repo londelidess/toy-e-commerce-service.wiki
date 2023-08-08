@@ -35,3 +35,38 @@
     * I can log out of my account and be redirected to the home page.
       * So that I can easily log out to keep my information secure.
 
+---
+## **Products**
+
+* As a user, I want to view all available products.
+  - When I'm on the `/products`:
+    - I expect to see a grid or list of products available on the platform.
+  
+* As a logged-in user, I want to view detailed information about a specific product.
+  - When I'm on the `/products/:productId` page:
+    - I expect to see detailed information about the product, including images, price, and reviews.
+
+* As a logged-in user who has the privilege to sell, I want to add a new product to the platform.
+  - When I'm on the `/products/add` page:
+    - I can fill out a form to submit details about the product, including uploading images.
+    - I expect the product to be available for other users to view and purchase once I submit it.
+
+* As a logged-in user, I want to edit the details of the products I have added.
+  - When I'm on the `/products/:productId/edit` page:
+    - I can modify product details and save the changes.
+      - So I can update the price, description, or other attributes if needed.
+
+* As a logged-in user, I want to delete products I've added if they're no longer available or for any other reason.
+  - When I'm on the `/products/:productId` or `/my-products` pages:
+    - I can click "Delete" next to a product I've added.
+      - Ensuring the product is no longer listed on the platform.
+
+* As a user, I want to search for products by their name or description.
+  - When I'm on the `/products` or any page with a search bar:
+    - I can enter a query and receive relevant product results on the `/search` page.
+  
+* As a logged-in user, I want to review a product.
+  - When I'm on the `/products/:productId` page:
+    - I can write and submit a review about the product.
+      - So that other users can benefit from my experience with the product.
+
