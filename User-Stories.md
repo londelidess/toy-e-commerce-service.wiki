@@ -35,7 +35,6 @@
     * I can log out of my account and be redirected to the home page.
       * So that I can easily log out to keep my information secure.
 
----
 ## **Products**
 
 * As a user, I want to view all available products.
@@ -69,4 +68,69 @@
   - When I'm on the `/products/:productId` page:
     - I can write and submit a review about the product.
       - So that other users can benefit from my experience with the product.
+## **Shopping Cart and Transactions**
+
+* As a logged-in user, I want to add products to my shopping cart.
+  - When I'm on the `/products/:productId` page:
+    - I can click "Add to Cart" to place the product in my shopping cart.
+
+* As a logged-in user, I want to view all products I've added to my cart.
+  - When I'm on the `/my-cart` page:
+    - I expect to see a list or grid of all products I've added, with the option to adjust quantities or remove products.
+
+* As a logged-in user, I want to remove products from my shopping cart.
+  - When I'm on the `/my-cart` page:
+    - I can click "Remove" next to a product to take it out of my cart.
+
+* As a logged-in user, I want to complete a transaction and purchase items in my cart.
+  - When I'm on the `/checkout` page:
+    - I can provide payment details and confirm my order, turning my cart into a completed transaction.
+
+* As a logged-in user, I want to view my past orders.
+  - When I'm on the `/my-orders` page:
+    - I can see a list of all my completed transactions and their details.
+
+## **Reviews**
+
+* As a logged-in user, I want to post reviews on products.
+  - When I'm on the `/products/:productId` page:
+    - I can write and submit my review for the product.
+
+* As the author of a review, I want to edit or delete my reviews.
+  - When I'm viewing a product on the `/products/:productId` page:
+    - I can modify or remove reviews I've previously submitted.
+
+* As a user, I want to view reviews of products.
+  - When I'm on the `/products/:productId` page:
+    - I expect to see all reviews submitted for the product.
+
+## **Favorites**
+
+* As a logged-in user, I want to mark products as my favorites.
+  - When I'm on the `/products/:productId` page:
+    - I can click "Add to Favorites" to save the product to my favorites list.
+
+* As a logged-in user, I want to view and manage my favorite products.
+  - When I'm on the `/my-favorites` page:
+    - I see all products I've marked as favorites, and I can remove them if I choose.
+
+## **Images**
+
+* As a product owner, I want to add multiple images to my product listings.
+  - When I'm adding or editing a product on the `/products/add` or `/products/:productId/edit` pages:
+    - I can upload multiple images to showcase the product.
+
+* As a logged-in user (if allowed), I want to include images in my product reviews.
+  - When I'm writing a review on the `/products/:productId` page:
+    - I can attach images relevant to my review.
+
+## **Past Orders & Reorder**
+
+* As a logged-in user, I want to view my past orders.
+  - When I'm on the `/my-orders` page:
+    - I see a list of all my completed transactions with their details.
+
+* As a logged-in user, I want the ability to reorder from my past transactions.
+  - When I'm on the `/my-orders` page:
+    - I can click "Reorder" next to a past order to quickly add those products back to my shopping cart.
 
