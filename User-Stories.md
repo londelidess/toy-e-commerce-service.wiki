@@ -35,24 +35,3 @@
     * I can log out of my account and be redirected to the home page.
       * So that I can easily log out to keep my information secure.
 
-## Posts
-
-* As a user, I want to view all available posts.
-  - When I'm on the `/`:
-    - I expect to receive a list of all posts in the system.
-
-* As a logged in user, I want to be able to create a new post to share my content.
-  - I can write and submit a post, when I'm on the `/new-post` page :
-    - I expect my post to be saved and viewable by others.
-
-* As a logged in user, I want to update my posts when I need to make changes or corrections.
-  - When I'm on the `/`, `/post/:postId`, or `/users/:userId/post` pages:
-    -  I can click "Edit" to make permanent changes to post that I have posted.
-      - So that I can fix any errors I make in my post.
-
-* As a logged in user, I want the ability to delete my posts if I no longer want them to be available.
-  - When I'm on the `/`, `/post/:postId`, or `/users/:userId/post` pages:
-    - I can click "Delete" to permanently delete a post I have posted.
-      - So that when I realize I shouldn't have publicly said something, I can easily remove it.
-
----
