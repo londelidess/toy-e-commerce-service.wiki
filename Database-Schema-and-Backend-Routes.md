@@ -100,7 +100,7 @@
 ---
 ## Tables
 ```
-users
+# users
 --------------------------------------------------------------------------------------------|
 | column name         | data type     | details                                              |
 --------------------------------------------------------------------------------------------|
@@ -118,7 +118,7 @@ Relationships:
 | transactions    | relationship | one-to-many with Transaction |
 | shopping_carts  | relationship | one-to-many with ShoppingCart |
 
-products
+# products
 ```
 --------------------------------------------------------------------------------------------|
 | column name         | data type     | details                                              |
@@ -136,7 +136,7 @@ Relationships:
 | reviews         | relationship | one-to-many with Review  |
 | favorites       | relationship | one-to-many with Favorite |
 
-categories
+# categories
 ```
 --------------------------------------------------------------------------------------------|
 | column name         | data type     | details                                              |
@@ -145,7 +145,7 @@ categories
 | name                | varchar       | not null, unique                                      |
 --------------------------------------------------------------------------------------------|
 
-shopping_cart
+# shopping_cart
 --------------------------------------------------------------------------------------------|
 | column name         | data type     | details                                              |
 --------------------------------------------------------------------------------------------|
@@ -153,7 +153,8 @@ shopping_cart
 | user_id             | integer       | not null, foreign key (references User)               |
 --------------------------------------------------------------------------------------------|
 ```
-cart_items
+
+# cart_items
 ```
 --------------------------------------------------------------------------------------------|
 | column name         | data type     | details                                              |
@@ -164,7 +165,8 @@ cart_items
 | quantity            | integer       |                                                       |
 --------------------------------------------------------------------------------------------|
 ```
-transactions
+
+# transactions
 ```
 --------------------------------------------------------------------------------------------|
 | column name         | data type     | details                                              |
@@ -175,7 +177,7 @@ transactions
 | total_amount        | decimal       |                                                       |
 --------------------------------------------------------------------------------------------|
 
-transaction_items
+# transaction_items
 ```
 --------------------------------------------------------------------------------------------|
 | column name         | data type     | details                                              |
@@ -187,7 +189,7 @@ transaction_items
 | price_at_time_of_purchase | decimal  |                                                       |
 --------------------------------------------------------------------------------------------|
 ```
-reviews
+# reviews
 ```
 --------------------------------------------------------------------------------------------|
 | column name         | data type     | details                                              |
@@ -200,7 +202,7 @@ reviews
 | review_date         | date          |                                                       |
 --------------------------------------------------------------------------------------------|
 ```
-favorites
+# favorites
 ```
 --------------------------------------------------------------------------------------------|
 | column name         | data type     | details                                              |
