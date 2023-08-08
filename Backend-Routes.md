@@ -15,7 +15,7 @@
 * An unauthorized endpoint to handle authentication failures.
   - `POST api/auth/unauthorized`
 
---
+---
 
 ## Session
 
