@@ -12,7 +12,7 @@
 
 3. **Products**
     - All users can view available products.
-    - Logged in users can add new products (if given permission or if the platform allows user-based selling).
+    - Logged in owner can add new products.
     - Product owners can edit and delete their products.
     - Users can search for products using a search bar.
 
