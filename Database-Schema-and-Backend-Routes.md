@@ -51,26 +51,36 @@
 ## Shopping Cart
 
 * Users can view all products in their cart.
-  - `GET api/cart`
+  - `GET api/shoppingcarts`
 
 * Users can add a product to their cart.
-  - `POST api/cart`
+  - `POST api/shoppingcarts`
+
+* Users can clear all products from their cart.
+  - `DELETE api/shoppingcarts/clear`
 
 * Users can remove a product from their cart.
-  - `DELETE api/cart/<product_id>`
+  - `DELETE api/shoppingcarts/<product_id>`
+
+* Users can update product quantity in their cart.
+  - `PUT api/shoppingcarts/<product_id>`
 
 * Users can complete a transaction/purchase.
-  - `POST api/cart/checkout`
+  - `POST api/shoppingcarts/checkout`
+
+
 
 ---
 
 ## Past Orders
 
-* Users can view all their past orders.
-  - `GET api/orders`
-
 * Users can reorder a past order.
-  - `POST api/orders/<order_id>/reorder`
+  - `POST api/shoppingcarts/orders/<order_id>/reorder`
+
+
+* Users can view all their past orders.
+  - `GET api/shoppingcarts/orders`
+
 
 ---
 
@@ -127,8 +137,8 @@ Relationships:
 | name                | varchar       | not null                                              |
 | description         | text          |                                                       |
 | price               | decimal       |                                                       |
-| added_by_user_id    | integer       | not null, foreign key (references User)               |
 | post_date           | date          | not null                                              |
+| added_by_user_id    | integer       | not null, foreign key (references User)               |
 | category_id         | integer       | not null, foreign key (references Category)            |
 --------------------------------------------------------------------------------------------|
 ```
@@ -144,14 +154,6 @@ Relationships:
 | id                  | integer       | not null, primary key                                 |
 | name                | varchar       | not null, unique                                      |
 --------------------------------------------------------------------------------------------|
-
-# shopping_cart
---------------------------------------------------------------------------------------------|
-| column name         | data type     | details                                              |
---------------------------------------------------------------------------------------------|
-| id                  | integer       | not null, primary key                                 |
-| user_id             | integer       | not null, foreign key (references User)               |
---------------------------------------------------------------------------------------------|
 ```
 
 # cart_items
@@ -161,6 +163,7 @@ Relationships:
 --------------------------------------------------------------------------------------------|
 | id                  | integer       | not null, primary key                                 |
 | cart_id             | integer       | not null, foreign key (references ShoppingCart)       |
+| user_id             | integer       | not null, foreign key (references User)               |
 | product_id          | integer       | not null, foreign key (references Product)            |
 | quantity            | integer       |                                                       |
 --------------------------------------------------------------------------------------------|
@@ -173,8 +176,8 @@ Relationships:
 --------------------------------------------------------------------------------------------|
 | id                  | integer       | not null, primary key                                 |
 | user_id             | integer       | not null, foreign key (references User)               |
-| date                | date          |                                                       |
-| total_amount        | decimal       |                                                       |
+| timestamp           | DateTime      |                                                       |
+| total_amount        | numeric       |                                                       |
 --------------------------------------------------------------------------------------------|
 ``` 
 
@@ -187,7 +190,7 @@ Relationships:
 | transaction_id      | integer       | not null, foreign key (references Transaction)        |
 | product_id          | integer       | not null, foreign key (references Product)            |
 | quantity            | integer       |                                                       |
-| price_at_time_of_purchase | decimal  |                                                       |
+| price_at_time_of_purchase | numeric |                                                       |
 --------------------------------------------------------------------------------------------|
 ```
 
