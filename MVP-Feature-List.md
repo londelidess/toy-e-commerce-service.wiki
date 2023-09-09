@@ -1,5 +1,5 @@
 ### **MVP Feature List**
-**Shopping Bliss**, an e-commerce platform, is a website where users can browse a variety of products, add them to their carts, engage in product reviews, and complete purchases with ease.
+**PLAYBOX**, an e-commerce platform, is a website where users can browse a variety of products, add them to their carts, engage in product reviews, and complete purchases with ease.
 
 1. **New account creation, log in, log out, and guest/demo login**
     - Users can sign up, log in, and log out.
@@ -39,17 +39,6 @@
 
 8. **Past Orders & Reorder**
     - Users can view their past orders and reorder.
-
-9. **Production README**
-    - Brief explanation of what the platform is and its purpose.
-    - How to start the development environment.
-    - Technologies used.
-    - Link to the live site.
-    - Link to Wiki docs or documentation.
-    - Discussion of two standout features of the platform.
-    - Challenges faced during development and their solutions.
-    - Code snippets showcasing notable aspects of the site's backend or frontend code.
-
 
 10. **Bonus Features**
     - **Search**: Users can search products by category.
